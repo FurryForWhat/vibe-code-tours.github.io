@@ -1,10 +1,12 @@
 ---
-name: Lwin Moe
+name: Lwin Hein Khant
 github: FurryForWhat
 cohort: 1
 role: builder
 skills: ["JavaScript", "Python", "React", "Copilot"]
-linkedin: linkedin.com/in/lwin-moe-13918519a
+linkedin: https://www.linkedin.com/in/kofurry/
+claude_101:      293x3v9qydhx
+claude_code_101: https://verify.skilljar.com/c/sbdx5cwzjhec
 ---
 
 Hi! I'm learning to vibe-code with AI. My goal is to build and ship something
